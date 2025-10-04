@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ffdee9, #b5fffc);
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    transition: background 1s ease-in-out;
+}
+
+.encabezado h1 {
+    font-size: 3rem;
+    color: #d6336c;
+    text-align: center;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 5px rgba(214, 51, 108, 0.3);
+}
+
+.encabezado h2 {
+    font-size: 1.2rem;
+    color: #444;
+    max-width: 700px;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.cuerpo {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 800px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+.poema {
+    white-space: pre-line;
+    font-size: 1.1rem;
+    color: #222;
+    line-height: 1.8;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Botones */
+.botones {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn-gusto {
+    background: #ff4d6d;
+    color: white;
+    box-shadow: 0px 5px 15px rgba(255, 77, 109, 0.4);
+}
+.btn-gusto:hover {
+    background: #d6336c;
+    transform: scale(1.1);
+}
+
+.btn-malo {
+    background: #6c757d;
+    color: white;
+    box-shadow: 0px 5px 15px rgba(108, 117, 125, 0.4);
+}
+.btn-malo:hover {
+    background: #495057;
+    transform: scale(1.1);
+}
+
+#mensaje {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.7s ease-in-out, transform 0.7s ease-in-out;
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+#mensaje.visible {
+    opacity: 1;
+    transform: translateY(15px);
+}
+
+#mensaje.positivo {
+    color: #d6336c;
+    text-shadow: 0px 0px 10px rgba(214, 51, 108, 0.6);
+}
+
+#mensaje.negativo {
+    color: #495057;
+    text-shadow: 0px 0px 10px rgba(0,0,0,0.4);
+}
